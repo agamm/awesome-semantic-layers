@@ -1,0 +1,19 @@
+readme.md
+  s_b8092face9cd27::t_909d1cfdee118c 1-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "524c476c03d7dce65386ece1e66e6acb6fd5eecb",
+  "prompts": {},
+  "sessions": {
+    "s_b8092face9cd27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3c04f3ac-0925-4627-84ef-c4771ef36755",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Agam More <Agam@agam.me>"
+    }
+  }
+}

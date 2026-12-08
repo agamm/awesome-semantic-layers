@@ -1,0 +1,14 @@
+readme.md
+  h_73ace4757ae777 44-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c3953322652fe7df6b3518ec76a2ef56d68ad026",
+  "prompts": {},
+  "humans": {
+    "h_73ace4757ae777": {
+      "author": "Agam More <Agam@agam.me>"
+    }
+  }
+}

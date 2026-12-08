@@ -41,6 +41,10 @@
 - [Snowflake Semantic Views](https://docs.snowflake.com/en/user-guide/views-semantic/overview) - Schema-level Snowflake objects capturing entities, relationships, facts, dimensions, and metrics natively in the warehouse for BI and Cortex Analyst.
 - [Databricks Metric Views](https://docs.databricks.com/aws/en/uc-semantics/metric-views) - Unity Catalog semantic objects separating reusable measure definitions from query-time dimensions for dashboards, external BI tools, and Genie Agents.
 - [LookML](https://docs.cloud.google.com/looker/docs/what-is-lookml) - Version-controlled modeling language in Looker defining joins, dimensions, and certified metrics consumed by Explores and Google's Conversational Analytics API.
+- [Microsoft Fabric Semantic Views](https://learn.microsoft.com/en-us/fabric/fundamentals/semantic-views-overview) - Lakehouse-level semantic definitions authored in Apache Ossie YAML that publish to read-only Direct Lake Power BI semantic models for reports and AI agents.
+- [AtScale](https://www.atscale.com) - Enterprise universal semantic layer bridging cloud warehouses with Excel, Power BI (MDX/DAX), BI tools, and AI agents via an MCP server.
+- [Strategy Mosaic](https://software.strategy.com/universal-semantic-layer/mosaic) - AI-assisted universal semantic layer from Strategy (formerly MicroStrategy) serving governed metrics across 200+ data sources via SQL, DAX/MDX, MCP, and Apache Ossie YAML.
+- [NVIDIA Auto-Ontology](https://github.com/NVIDIA/auto-ontology) - Apache-2.0 Python framework that compiles database schemas and query history into a validated semantic layer exposed to agents over MCP.
 
 ## Standards
 

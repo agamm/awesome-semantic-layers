@@ -1,6 +1,6 @@
 # Contribution Guidelines
 
-Thanks for helping. This list is a curation, not a directory, so the bar is "I would recommend this to a CTO evaluating GenBI".
+Thanks for helping. This list is a curation, not a directory, so the bar is "I would recommend this to a CTO evaluating semantic layers or AI analytics".
 
 ## Adding an entry
 

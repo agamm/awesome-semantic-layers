@@ -1,0 +1,21 @@
+contributing.md
+  s_b0052f2ceda0c4::t_b812afacb1f985 3
+readme.md
+  s_b0052f2ceda0c4::t_81a8cdf8ace95a 1,3,7-9,11-12,14,18,24-27,31-34,44-61,73,85,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8e6ddc1253520afc46efea065de33f74f78d42a5",
+  "prompts": {},
+  "sessions": {
+    "s_b0052f2ceda0c4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "904023e2-6f84-4796-90be-3407c6439b1f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Agam More <Agam@agam.me>"
+    }
+  }
+}

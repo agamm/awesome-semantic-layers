@@ -98,6 +98,8 @@
 - [Text-to-SQL for Enterprise Data Analytics](https://arxiv.org/abs/2507.14372) - LinkedIn engineering paper on deploying SQL Bot internally with dataset customization, custom instructions, and example query retrieval.
 - [Text-to-SQL Benchmarks are Broken](https://www.vldb.org/cidrdb/papers/2026/p5-jin.pdf) - CIDR 2026 paper critiquing benchmark contamination, underspecified schemas, and evaluation flaws in text-to-SQL suites.
 
+- [Semantic Layer Example for AI Agents](https://agenticdatastack.org/semantic-layer-example) - Interactive teaching example using fictional orders to explore metric grain, date filters, SQL, and join fanout.
+
 ## Related Lists
 
 - [Awesome Data Agents](https://github.com/HKUSTDial/awesome-data-agents) - Continuously updated reading list of research papers on autonomous data agents.

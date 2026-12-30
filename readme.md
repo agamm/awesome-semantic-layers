@@ -40,6 +40,7 @@
 - [Apache Ossie](https://github.com/apache/ossie) - Vendor-neutral YAML and JSON specification (formerly Open Semantic Interchange) under Apache incubation for exchanging semantic models across warehouses, BI tools, and AI agents.
 - [Model Context Protocol](https://modelcontextprotocol.io) - Open client-server protocol standardizing how AI agents discover and invoke governed tools, schemas, and semantic layers across data platforms.
 - [Substrait](https://substrait.io) - Cross-language serialization specification for relational query plans enabling portable analytical execution across query engines.
+- [ODAP Governed Read Profile](https://github.com/open-data-agent-platform/odap-gateway/tree/main/docs/governed-read) - Public draft binding an agent's approval to a specific metric definition and revision so a changed definition requires fresh approval.
 
 ## AI Analytics Platforms
 
